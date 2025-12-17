@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <!-- link css -->
+  <link rel="stylesheet" href="assets/css/header.css">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/common.css" />
+  <link rel="stylesheet" href="assets/css/icon.css" />
+  <link rel="stylesheet" href="assets/css/form-candidate.css" />
+  <link rel="stylesheet" href="assets/css/table-candidate.css" />
+  <link rel="stylesheet" href="assets/css/modal-add-candidate.css" />
+</head>
+
+<body>
+  <!-- container -->
+  <div class="container display-flex flex-direction-column">
+    <!-- header -->
+    <div class="header display-flex">
+      <!-- header-left -->
+      <div class="header-left display-flex">
+        <div class="a event-noel display-flex">
+          <div class="header-title header-icon display-flex">
+            <div class="icon-switch-app"></div>
+          </div>
+          <div class="header-title header-icon display-flex">
+            <div class="slidebar-icon icon-logo"></div>
+            <div class="slidebar-content">Tuyển dụng</div>
+          </div>
+
+        </div>
+
+        <div class="header-title header-left-search-box display-flex">
+          <div class="icon slidebar-icon icon-search"></div>
+          <input class="search-input" type="text" placeholder="Tìm kiếm tin tuyển dụng, ứng viên, nhân tài..." />
+        </div>
+      </div>
+      <!-- header-right -->
+      <div class="header-right display-flex align-items-center">
+        <div class="recuiment-page display-flex">
+          <div class="icon slidebar-icon icon-global"></div>
+          <div class="slidebar-content">Website tuyển dụng</div>
+        </div>
+        <!-- list icon header-right -->
+        <div class="icon-header-right display-flex justify-content-space-around align-items-center">
+          <div class="icon-wrapper icon-right-32px">
+            <div class="notification-icon"></div>
+          </div>
+
+          <div class="icon-wrapper icon-right-32px">
+            <div class="store-icon"></div>
+          </div>
+
+          <div class="icon-wrapper icon-right-32px">
+            <div class="apui-user-controlpanel-item"></div>
+          </div>
+
+          <div class="icon-wrapper icon-right-32px" title="Tin nhắn">
+            <div class="icon-message1"></div>
+          </div>
+
+          <div class="icon-wrapper icon-right-32px" title="Thông báo">
+            <div class="icon-notification"></div>
+          </div>
+
+          <div class="icon-wrapper icon-right-32px" title="Trợ giúp">
+            <div class="icon-help"></div>
+          </div>
+
+          <div class="icon-wrapper icon-right-32px" title="Tính năng khác">
+            <div class="icon icon-moremenu-trigger"></div>
+          </div>
+
+          <div class="icon-wrapper icon-right-32px" title="Kiến thức hữu ích">
+            <div class="icon-knowledge"></div>
+          </div>
+
+          <div class="icon-wrapper icon-right-32px">
+            <img class="icon-avatar-user"
+              src="https://amisplatform.misacdn.net/APIS/PlatformAPI/api/Avatar/77b8feac-dfe5-4b47-b1ff-ac9a2eaced5a/LT0YJBOP.jpg?avatarID=03762a31-c8c5-45ae-887b-17bcdc47043b&width=64&height=64"
+              alt="">
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- content -->
+    <div class="content flex1 display-flex">
+      <!-- SLIDEBAR -->
+      <div class="slidebar display-flex flex-direction-column justify-content-space-between" id="slidebar">
+        <div class="slidebar-overlay"></div>
+        <div class="slidebar-expand">
+          <div class="slidebar-list">
+            <div class="slidebar-item display-flex align-items-center" title="Tin tuyển dụng">
+              <div class="icon slidebar-icon icon-sb-recuiment"></div>
+              <div class="slidebar-content"> Tin tuyển dụng </div>
+            </div>
+
+            <div class="slidebar-item display-flex" title="Ứng viên">
+              <div class="icon slidebar-icon icon-candiate"></div>
+              <div class="slidebar-content"> Ứng viên </div>
+            </div>
+
+            <div class="slidebar-item display-flex" title="Lịch">
+              <div class="icon slidebar-icon icon-calender"></div>
+              <div class="slidebar-content"> Lịch </div>
+            </div>
+
+            <div class="slidebar-item display-flex" title="Kho tiềm năng">
+              <div class="icon slidebar-icon icon-talentPool"></div>
+              <div class="slidebar-content"> Kho tiềm năng </div>
+            </div>
+
+            <div class="slidebar-item display-flex" title="Chiến dịch tuyển dụng">
+              <div class="icon slidebar-icon icon-sb-recruitment-campaign-active"></div>
+              <div class="slidebar-content"> Chiến dịch tuyển dụng </div>
+            </div>
+
+            <div class="slidebar-item display-flex" title="Công việc">
+              <div class="icon slidebar-icon icon-task"></div>
+              <div class="slidebar-content"> Công việc </div>
+            </div>
+
+            <div class="slidebar-item display-flex" title="aiMarketing">
+              <div class="icon slidebar-icon icon-email-ai-marketing"></div>
+              <div class="slidebar-content"> aiMarketing </div>
+            </div>
+
+            <div class="slidebar-item display-flex" title="Trao đổi với ứng viên">
+              <div class="icon slidebar-icon icon-chatbox"></div>
+              <div class="slidebar-content"> Trao đổi với ứng viên </div>
+            </div>
+
+            <div class="slidebar-item display-flex" title="Báo cáo">
+              <div class="icon slidebar-icon icon-report"></div>
+              <div class="slidebar-content"> Báo cáo </div>
+            </div>
+
+            <div class="slidebar-item display-flex" title="Thiết lập">
+              <div class="icon slidebar-icon icon-setting2"></div>
+              <div class="slidebar-content"> Thiết lập </div>
+            </div>
+
+            <div class="slidebar-item display-flex" title="Kiến thức hữu ích">
+              <div class="slidebar-icon icon-knowledge"></div>
+              <div class="slidebar-content"> Kiến thức hữu ích </div>
+            </div>
+          </div>
+
+
+        </div>
+        <!-- THU GON -->
+        <div class="phan-thu-gon display-flex flex-direction-row border-radius" title="Thu gọn"
+        >
+          <span id="toggleIcon">◀</span>
+          <div class="slidebar-content">Thu gọn</div>
+        </div>
+
+      </div>
+      <!-- MAIN CONTENT -->
+      <div class="main-content">
+        <div class="btn-content display-flex flex-direction-row">
+          <div class="left-content">Ứng viên</div>
+          <div class="add-candidate display-flex justify-content-flex-end align-items-center border-radius">
+            <div class="icon btn-add"></div>
+            <button onclick="openModal()">Thêm ứng viên</button>
+
+            <div class="more-insert-option display-flex align-items-center" onclick="toggleDropdown(event)">
+              <div class="icon icon-down">
+              </div>
+              <div class="dropdown-menu">
+                <div class="app-dropdown-item">
+                  <div class="icon icon-magic-pen"></div>
+                  <div class="app-item-content">Thêm hàng loạt</div>
+                </div>
+
+                <div class="app-dropdown-item">
+                  <div class="icon icon-order-left"></div>
+                  <div class="app-item-content">Nhập khẩu</div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+        <div class="area-table-tool display-flex flex-direction-column" style="padding: 16px">
+          <div class="toolbar-grid bg-wh" style="    white-space: nowrap;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    padding:16px;">
+            <div class="toolbar-gird-left display-flex align-items-end">
+              <div class="icon icon-search"></div>
+              <input id="quickSearchInput" type="text" placeholder="Tìm kiếm hoặc nhờ AI trợ giúp">
+            </div>
+
+            <div class="toolbar-gird-right">
+              <div class="toolbar-list-icon">
+                <div class="toolbar-item">
+                  <div class="icon icon-filter"></div>
+                </div>
+                <div class="toolbar-item">
+                  <div class="icon icon-export"></div>
+                </div>
+                <div class="toolbar-item">
+                  <div class="icon icon-interactive-history"></div>
+                </div>
+                <div class="toolbar-item">
+                  <div class="icon icon-setting"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- TABLE-CANDIDATE -->
+          <div class="table-content bg-wh">
+            <table>
+              <thead>
+                <tr>
+                  <th class="checkbox-col">
+                    <input type="checkbox" id="selectAll">
+                  </th>
+                  <th>Họ và tên</th>
+                  <th>Email</th>
+                  <th>Số điện thoại</th>
+                  <th>Chiến dịch tuyển dụng</th>
+                  <th>Vị trí tuyển dụng</th>
+                  <th>Tin tuyển dụng</th>
+                  <th>Vòng tuyển dụng</th>
+                  <th>Đánh giá</th>
+                  <th>Ngày ứng tuyển</th>
+                  <th>Nguồn ứng tuyển</th>
+                  <th>Trình độ đào tạo</th>
+                  <th>Nơi đào tạo</th>
+                  <th>Chuyên ngành</th>
+                  <th>Nơi làm việc gần đây</th>
+                  <th>Nhân sự khai thác</th>
+                  <th>Đơn vị sử dụng</th>
+                  <th>Phù hợp với chân dung</th>
+                  <th>Khu vực</th>
+                  <th>Người giới thiệu</th>
+                  <th>Thông tin tiếp cận</th>
+                  <th>Thuộc kho tiềm năng</th>
+                  <th>Tài khoản ứng viên</th>
+                  <th>Thẻ</th>
+                  <th>Trạng thái</th>
+                  <th>Giới tính</th>
+                  <th>Ngày sinh</th>
+                  <th>Địa chỉ</th>
+                  <th>Lý do loại</th>
+                  <th>Cộng tác viên</th>
+                  <th>Ngày tiếp cận</th>
+                  <th>Trạng thái mời nhận việc</th>
+                </tr>
+              </thead>
+
+              <tbody id="tableBody">
+
+              </tbody>
+
+            </table>
+          </div>
+
+          <div class="pagination-footer display-flex">
+            <div class="total-records">
+              Tổng: <strong id="totalRecords">53</strong> bản ghi
+            </div>
+
+            <div class="pagination-controls">
+              <div class="rows-per-page">
+                <label>Số bản ghi/trang</label>
+                <select id="rowsPerPage">
+                  <option value="10">10</option>
+                  <option value="25" selected>25</option>
+                  <option value="50">50</option>
+                  <option value="100">100</option>
+                </select>
+              </div>
+
+              <div class="page-info">
+                <span id="pageRange">1 - 25</span>
+                <span>bản ghi</span>
+              </div>
+
+              <div class="page-nav">
+                <button id="prevBtn" disabled title="Trang trước">
+                  <div class="icon icon-page-left" fill="currentColor"></div>
+                </button>
+
+                <button id="nextBtn" title="Trang sau">
+                  <div class="icon icon-page-right" fill="currentColor"></div>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+    <!-- MODAL -->
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal">
+        <div class="modal-header display-flex justify-content-space-between align-items-center">
+          <h2>Thêm ứng viên mới</h2>
+          <div class="icon icon-cancel" onclick="closeModal()"></div>
+        </div>
+
+        <div class="modal-body display-flex flex-direction-row">
+          <div class="modal-left">
+            <div class="avatar-placeholder">
+              Ảnh
+            </div>
+          </div>
+          <div class="modal-right">
+            <form id="candidateForm">
+
+              <!-- HỌ VÀ TÊN-->
+              <div class="form-row fullname-row display-flex flex-direction-column">
+                <div class="form-label">Họ và tên<span class="icon-color-red">*</span></div>
+                <input class="form-input" type="text" placeholder="Nhập họ và tên">
+
+              </div>
+              <!-- dateOfBirth-Gender -->
+              <div class="form-row display-flex justify-content-space-between">
+
+                <div class="form-group width45">
+                  <label class="form-label">Ngày sinh</label>
+                  <input type="date" class="form-input" name="birthday">
+                </div>
+
+                <div class="form-group width45">
+                  <label class="form-label">Giới tính</label>
+                  <select class="form-select" name="gender" required>
+                    <option value="">-- chọn --</option>
+                    <option value="Male">Male</option>
+                    <option value="FeMale">FeMale</option>
+                  </select>
+                </div>
+
+              </div>
+
+              <div class="form-row area-row display-flex flex-direction-column">
+                <label class="form-label">
+                  Khu vực
+                </label>
+
+                <input class="form-input" list="areaList" placeholder="Chọn hoặc nhập khu vực" />
+
+                <datalist id="areaList">
+                  <option value="Hà Nội"></option>
+                  <option value="Hồ Chí Minh"></option>
+                  <option value="Đà Nẵng"></option>
+                  <option value="Cần Thơ"></option>
+                </datalist>
+              </div>
+
+
+              <div class="form-row display-flex justify-content-space-between">
+                <!-- phone-number -->
+                <div class="form-group width45">
+                  <label class="form-label required">Số điện thoại</label>
+                  <input type="tel" class="form-input" name="phone" placeholder="0912345678" pattern="[0-9]{10}"
+                    required>
+                </div>
+                <!-- email -->
+                <div class="form-group width45">
+                  <label class="form-label"> Email</label>
+                  <input class="form-input" type="text" placeholder=" Điền email ">
+                </div>
+              </div>
+              <!-- place -->
+              <div class="form-row display-flex flex-direction-column">
+                <div class="form-label"> Địa chỉ </div>
+                <input type="text" class="form-input" placeholder=" Điền địa chỉ ">
+              </div>
+
+              <!-- field education -->
+              <div class="form-row display-flex flex-direction-column">
+                <div class="form-label"> Học vấn </div>
+                <div class="education display-flex flex-direction-column">
+                  <div class="education-level display-flex align-items-center justify-content-space-between">
+                    <div class="form-label"> Trình độ đào tạo </div>
+                    <input list="degreeList" class="form-input" placeholder=" Nhập trình độ đào tạo..." />
+
+                    <datalist id="degreeList">
+                      <option value="Cử nhân">
+                      <option value="Kĩ sư">
+                      <option value="Tiến sĩ">
+                    </datalist>
+                  </div>
+                  <div class="education-place display-flex align-items-center justify-content-space-between">
+                    <div class="form-label"> Nơi đào tạo </div>
+                    <input list="education-place-list" class="form-input" placeholder=" Nhập nơi đào tạo ..." />
+
+                    <datalist id="education-place-list">
+                      <option value="HaNoi">
+                      <option value="DaNang">
+                      <option value="HCM">
+                    </datalist>
+                  </div>
+                  <div class="education-major display-flex align-items-center justify-content-space-between">
+                    <div class="form-label"> Chuyên ngành </div>
+                    <input list="education-major-list" class="form-input" placeholder=" Nhập chuyên ngành ..." />
+                    <datalist id="education-major-list">
+                      <option value="CNTT">
+                      <option value="MKT">
+                      <option value="HCM">
+                    </datalist>
+                  </div>
+                </div>
+              </div>
+              <div class="form-row form-row-apply display-flex align-items-center justify-content-space-between">
+                <div class="form-group form-row-apply-date ">
+                  <label class="form-label"> Ngày ứng tuyển<span class="icon-color-red">*</span> </label>
+                  <input type="date" class="form-input">
+                </div>
+                <div class="form-group form-row-apply-src ">
+                  <label class="form-label">Nguồn ứng viên</label>
+                  <select class="form-select" name="source">
+                    <option value="">-- Chọn nguồn --</option>
+                    <option value="website">Website</option>
+                    <option value="facebook">Facebook</option>
+                    <option value="linkedin">LinkedIn</option>
+                    <option value="indeed">Indeed</option>
+                    <option value="referral">Giới thiệu</option>
+                    <option value="other">Khác</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row form-row-apply display-flex align-items-center justify-content-space-between">
+                <div class="form-group form-row-apply-cus">
+                  <label class="form-label"> Nhân sự khai thác </label>
+                  <input list="customer-list" class="form-input" placeholder=" Nhập nhân sự " />
+                  <datalist id="customer-list">
+                    <option value="Customer A">
+                    <option value="Customer B">
+                    <option value="Customer C">
+                  </datalist>
+                </div>
+                <div class="form-group form-row-apply-ct">
+                  <label class="form-label"> Cộng tác viên </label>
+                  <input list="customer2-list" class="form-input" placeholder=" Nhập cộng tác viên " />
+                  <datalist id="customer2-list">
+                    <option value="Customer A">
+                    <option value="Customer B">
+                    <option value="Customer C">
+                  </datalist>
+                </div>
+              </div>
+              <div class="form-row display-flex flex-direction-column">
+                <label class="form-label"> Nơi làm việc gần đây </label>
+                <input class="form-input" placeholder=" Nhập nơi làm việc gần đây " />
+              </div>
+              <div class="form-row  display-flex flex-direction-column">
+                <label class="form-label"> Thời gian </label>
+                <div class="form-row form-row-input-date display-flex justify-content-space-between">
+                  <div class="form-group width45">
+                    <input type="date" class="form-input">
+                  </div>
+                  <div class="form-group width45">
+                    <input type="date" class="form-input">
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-row display-flex flex-direction-column">
+                <label class="form-label"> Vị trí công việc </label>
+                <input class="form-input" placeholder=" Nhập vị trí công việc " />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label"> Mô tả công việc </label>
+                <textarea class="form-textarea" name="note" placeholder="Nhập mô tả công việc " rows="4"></textarea>
+              </div>
+
+
+          </div>
+
+        </div>
+        <div class="modal-footer display-flex justify-content-flex-end">
+          <button class="btn-cancel" type="button" onclick="closeModal()">Hủy</button>
+          <button class="btn-save" type="submit"> Lưu </button>
+        </div>
+
+        </form>
+      </div>
+
+    </div>
+    <script src="./assets/js/main.js"></script>
+    <script src="./assets/js/common.js"></script>
+    <script type="module" src="./assets/js/candidate/candidate-table.js"></script>
+    <script type="module" src="./assets/js/candidate/search-candidate.js"></script>
+    <script type="module" src="./assets/js/candidate/paginatedTable.js"></script>
+    <script type="module" src="./assets/js/candidate/candidate-form-handle.js"></script>
+    <script type="module" src="./assets/js/slideBar-collaps.js"></script>
+
+</body>
+
+</html>

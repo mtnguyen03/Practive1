@@ -1,0 +1,60 @@
+.justify-content-center {
+  justify-content: center;
+}
+
+.display-flex {
+  display: flex;
+}
+
+.flex-direction-column {
+  flex-direction: column;
+}
+.flex-direction-row {
+  flex-direction: row;
+}
+
+.flex1 {
+  flex: 1;
+}
+
+.align-items-flex-end {
+  align-items: flex-end;
+}
+.align-items-end{
+  align-items: end;
+}
+
+.justify-content-flex-end {
+  justify-content: flex-end;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.justify-content-space-evenly{
+  justify-content: space-evenly;
+}
+
+.justify-content-space-around{
+  justify-content: space-around;
+}
+.justify-content-space-between{
+  justify-content: space-between;
+}
+
+.border-radius{
+  border-radius: 5px;
+}
+
+.cell{
+  height: 32px;
+}
+
+.width45{
+  width: 48%;
+}
+
+.bg-wh{
+  background-color: white;
+}

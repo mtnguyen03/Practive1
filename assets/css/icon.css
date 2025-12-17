@@ -1,0 +1,271 @@
+/* Base icon styles */
+.icon {
+  width: 24px;
+  height: 24px;
+  min-width: 20px;
+  mask-image: url("../icons/ICON.svg");
+  mask-repeat: no-repeat;
+  background: #e0e0e0;
+}
+
+.icon-default {
+  background: url("../icons/ICON.svg") no-repeat;
+  width: 20px;
+  height: 20px;
+}
+
+/* Logo */
+.icon-logo {
+  width: 32px;
+  height: 32px;
+  background: url("https://amisplatform.misacdn.net/apps/recruit/logo-recruitment-new.d56a0096f9a2229b.svg")
+    no-repeat;
+  background-size: contain;
+}
+
+/* Header icons - 24px */
+.notification-icon,
+.icon-knowledge,
+.icon-search,
+.icon-message1,
+.icon-notification,
+.icon-help {
+  width: 24px;
+  height: 24px;
+  background-repeat: no-repeat;
+}
+
+.notification-icon {
+  background-image: url(https://amisplatform.misacdn.net/apps/recruit/icon-notification-version.d5e3dc604036ed5b.svg);
+  background-size: cover;
+}
+
+.icon-knowledge {
+  background-image: url("../icons/knowledge.svg");
+}
+
+.icon-message1 {
+  background-image: url("../icons/icon-chat-header.svg");
+}
+
+.icon-notification {
+  background-image: url("../icons/icon-notification.svg");
+}
+
+.icon-help {
+  background-image: url("../icons/icon-help.svg");
+}
+
+/* Header icons - 20px */
+.store-icon,
+.apui-user-controlpanel-item {
+  width: 24px;
+  height: 24px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.store-icon {
+  background: url(https://cdnstore.misacdn.net/lib/static/cs-icon-store.svg)
+    no-repeat center;
+  background-size: 20px 20px;
+}
+
+.apui-user-controlpanel-item {
+  background-image: url("../icons/user-control.svg");
+}
+
+/* Avatar */
+.icon-avatar-user {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #4285f4;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+/* Mask positions */
+.icon-sb-recuiment {
+  mask-position: -94px -113px;
+}
+.icon-search {
+  mask-position: -308px -1098px;
+}
+.icon-global {
+  mask-position: 0px -608px;
+  background: #727272;
+}
+.icon-candiate {
+  mask-position: -24px -112px;
+}
+.icon-calender {
+  mask-position: -144px -113px;
+}
+.icon-campain {
+  mask-position: -126px 3px;
+}
+.icon-task {
+  mask-position: -336px -113px;
+}
+.icon-minimize {
+  mask-position: -108px -47px;
+}
+.icon-setting {
+  mask-position: -24px -608px;
+  background: #878788;
+}
+
+.icon-setting2 {
+  mask-position: -24px -608px;
+  background: #e9e9eb;
+}
+.icon-report {
+  mask-position: -74px -114px;
+}
+.icon-chatbox {
+  mask-position: -74px -845px;
+}
+.icon-down {
+  mask-position: -36px -807px;
+  background-color: aliceblue;
+  width: 16px;
+  height: 16px;
+}
+.icon-talentPool {
+  mask-position: 0px -112px;
+}
+.icon-sb-recruitment-campaign-active {
+  mask-position: -73px -633px;
+}
+.icon-email-ai-marketing {
+  mask-position: -160px -248px;
+}
+
+.icon-cancel {
+  mask-position: -73px -136px;
+  background: #666666;
+}
+
+.btn-add {
+  width: 20px;
+  height: 20px;
+  mask-position: -196px -116px;
+  background-color: white;
+}
+
+/* Layout */
+.icon-right-32px {
+  width: 32px;
+  height: 32px;
+}
+
+.icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-header-right {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.icon-down {
+  flex-shrink: 0; /* Giữ nguyên kích thước icon */
+}
+
+.add-candidate {
+  display: flex;
+  align-items: center; /* Căn giữa tất cả children */
+}
+
+.icon-filter {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  mask-position: -40px -656px;
+  background: #878788;
+}
+
+.icon-export {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  mask-position: -60px -656px;
+  background: #878788;
+}
+
+.icon-magic-pen {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  mask-position: -80px -656px;
+  margin: 10px;
+}
+
+.icon-order-left {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  mask-position: -80px -676px;
+  margin: 10px;
+}
+
+.app-dropdown-item {
+  height: 40px;
+  line-height: 40px;
+  text-align: left;
+  padding: 0px 12px;
+  font-size: 14px;
+  display: flex;
+}
+.icon-interactive-history {
+  mask-position: 0 -844px;
+  background: #878788;
+}
+
+.icon-moremenu-trigger {
+  mask-position: -50px -610px;
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  background-color: #666666;
+}
+
+.icon-switch-app {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  background-image: url(https://amisplatform.misacdn.net/apps/recruit/icon-swich-app-white.248ca01677e3e31a.svg);
+}
+
+.icon-page-left {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  mask-position: -60px -696px;
+}
+
+.icon-page-right {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  mask-position: -40px -696px;
+}
+
+.icon-color-red {
+  color: #ff1d1d !important;
+  margin-left: 4px;
+}

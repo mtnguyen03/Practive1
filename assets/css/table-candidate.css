@@ -1,0 +1,117 @@
+
+/* TABLE */
+.table-content {
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+}
+table {
+  width: 100%;
+  min-width: 2200px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border-top: 1px solid #e0e0e0;
+  border-bottom: 1px solid #e0e0e0;
+  border-left: none !important;
+  border-right: none !important;
+  white-space: nowrap;
+}
+
+td {
+  width: max-content;
+  padding: 10px;
+}
+
+th {
+  background: #f5f5f5;
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #202124;
+  border-bottom: 1px solid #e0e0e0;
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+
+.checkbox-col {
+  width: 48px;
+  text-align: center;
+
+
+  position: sticky;
+  left: 0;
+  z-index: 20;
+  background: #f5f5f5;
+}
+
+
+tbody td.checkbox-col {
+  position: sticky;
+  left: 0;
+  z-index: 5;
+  background: white;
+  border-right: 1px solid #e0e0e0;
+}
+
+
+tbody tr:hover td.checkbox-col {
+  background: #f8f9fa;
+}
+
+
+.checkbox-col::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -1px;
+  bottom: 0;
+  width: 1px;
+  background: #e0e0e0;
+}
+
+tr:hover {
+  background-color: #e1eeff;
+}
+
+
+.checkbox-col::after {
+  display: none;
+}
+
+
+tbody td.checkbox-col {
+  border-right: none !important;
+  border-left: none !important;
+}
+
+
+thead th {
+  border-bottom: 1px solid #e0e0e0 !important; 
+  border-top: 1px solid #e0e0e0 !important; 
+}
+
+.left-content {
+  font-size: 20px;
+  font-weight: 700;
+  padding-top: 8px;
+  padding-bottom: 4px;
+}
+
+.add-candidate button {
+  background: #4285f4;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

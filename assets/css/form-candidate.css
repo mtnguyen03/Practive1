@@ -1,0 +1,69 @@
+.form-row {
+  display: flex;
+  margin-bottom: 5px;
+  width: 100%;
+}
+
+.form-row.full {
+  grid-template-columns: 1fr;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-size: 14px;
+  color: #1e2633;
+  height: 25px !important;
+  line-height: 25px !important;
+  font-family: Inter;
+  font-weight: 600;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  padding: 10px 12px;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: inherit;
+  color: #202124;
+  transition: all 0.2s;
+  background: white;
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.education .form-input {
+  width: 60%;
+}
+
+.education {
+  gap: 12px;
+}
+
+.form-row-apply {
+  width: 100%;
+}
+
+.form-row-apply-date,
+.form-row-apply-src,
+.form-row-apply-cus,
+.form-row-apply-ct {
+  width: 48%;
+}
+
+.form-input.date {
+  width: 48%;
+}
+
+.form-row-input-date{
+  gap: 10px;
+}
