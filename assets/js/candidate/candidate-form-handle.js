@@ -1,5 +1,5 @@
 import { renderTable, getCandidatesFromStorage } from "./candidate-table.js";
-
+import { renderPaginatedTable } from "./paginated-table.js";
 const STORAGE_KEY = "CANDIDATE_LIST";
 let currentData = getCandidatesFromStorage(); // Dữ liệu ban đầu khi load trang
 
@@ -9,7 +9,10 @@ console.log("[INIT] Dữ liệu ban đầu từ storage:", currentData);
  * Handle submit candidate form - WITH FULL DEBUG
  */
 function handleSubmit(event) {
-  console.log("%c=== BẮT ĐẦU SUBMIT FORM ===", "color: blue; font-weight: bold");
+  console.log(
+    "%c=== BẮT ĐẦU SUBMIT FORM ===",
+    "color: blue; font-weight: bold"
+  );
 
   event.preventDefault();
 
@@ -40,24 +43,35 @@ function collectFormData(form) {
 
   return {
     // Trường bắt buộc để render đúng
-    CandidateName: form.querySelector(".fullname-row input")?.value.trim() || "",
+    CandidateName:
+      form.querySelector(".fullname-row input")?.value.trim() || "",
     Mobile: form.phone?.value.trim() || "",
-    Email: form.querySelector('input[placeholder*="email"]')?.value.trim() || "",
+    Email:
+      form.querySelector('input[placeholder*="email"]')?.value.trim() || "",
     AreaName: form.querySelector(".area-row input")?.value.trim() || "",
     ChannelName: form.source?.value || "",
 
     // Ngày tháng đúng định dạng ISO như API
-    ApplyDate: form.querySelector(".form-row-apply-date input")?.value 
-      ? new Date(form.querySelector(".form-row-apply-date input").value + "T00:00:00.000+07:00").toISOString()
+    ApplyDate: form.querySelector(".form-row-apply-date input")?.value
+      ? new Date(
+          form.querySelector(".form-row-apply-date input").value +
+            "T00:00:00.000+07:00"
+        ).toISOString()
       : null,
-    Birthday: form.birthday?.value 
+    Birthday: form.birthday?.value
       ? new Date(form.birthday.value + "T00:00:00.000+07:00").toISOString()
       : null,
 
     // Giới tính theo kiểu số như API (1 = Nam, 0 = Nữ)
-    Gender: form.gender?.value === "Male" ? 1 : form.gender?.value === "FeMale" ? 0 : null,
+    Gender:
+      form.gender?.value === "Male"
+        ? 1
+        : form.gender?.value === "FeMale"
+        ? 0
+        : null,
 
-    Address: form.querySelector('input[placeholder*="địa chỉ"]')?.value.trim() || "",
+    Address:
+      form.querySelector('input[placeholder*="địa chỉ"]')?.value.trim() || "",
 
     // Các trường khác để tránh lỗi render
     CandidateID: null, // hoặc Date.now() nếu muốn
@@ -85,8 +99,8 @@ function collectFormData(form) {
     HireDate: null,
     OfferStatus: null,
     Avatar: null,
-    AvatarColor: getRandomColor(), 
-    Active: 1, 
+    AvatarColor: getRandomColor(),
+    Active: 1,
     IsNew: 1,
     IsDuplicate: 0,
     IsHaveCV: 0,
@@ -101,15 +115,27 @@ function collectFormData(form) {
     UnreadEmailQuantity: 0,
     UnreadCommentQuantity: 0,
 
-   
-    id: Date.now(), 
-    createdAt: now
+    id: Date.now(),
+    createdAt: now,
   };
 }
 
 // Hàm tạo màu ngẫu nhiên như trước
 function getRandomColor() {
-  const colors = ['#FF6B6B', '#4ECDC4', '#45B7D1', '#96CEB4', '#FECA57', '#DDA0DD', '#AA64E3', '#39C5AB', '#64D271', '#EDC201', '#FC91AD', '#21AAEA'];
+  const colors = [
+    "#FF6B6B",
+    "#4ECDC4",
+    "#45B7D1",
+    "#96CEB4",
+    "#FECA57",
+    "#DDA0DD",
+    "#AA64E3",
+    "#39C5AB",
+    "#64D271",
+    "#EDC201",
+    "#FC91AD",
+    "#21AAEA",
+  ];
   return colors[Math.floor(Math.random() * colors.length)];
 }
 
@@ -153,7 +179,11 @@ function doSave(candidate) {
   // === FIX QUAN TRỌNG: Cập nhật lại currentData ===
   currentData = data;
 
-  console.log("%cLưu thành công! Tổng ứng viên:", "color: green; font-weight: bold", currentData.length);
+  console.log(
+    "%cLưu thành công! Tổng ứng viên:",
+    "color: green; font-weight: bold",
+    currentData.length
+  );
   console.log("Ứng viên vừa thêm:", candidate);
 }
 
@@ -171,8 +201,8 @@ function endSave(form) {
   }
 
   // 3. Render lại bảng với dữ liệu MỚI NHẤT
-  renderTable(currentData);
-
+  renderPaginatedTable(currentData);
+  location.reload;
 }
 
 // Chờ DOM load xong rồi gắn sự kiện submit
@@ -185,5 +215,4 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   form.addEventListener("submit", handleSubmit);
-
 });

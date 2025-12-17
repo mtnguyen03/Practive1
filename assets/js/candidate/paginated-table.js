@@ -12,24 +12,30 @@ let currentData = candidateData.Data.PageData; // Data after search/filter
 
 // ================= PAGINATION FUNCTIONS =================
 
+
 /**
  * Render table data based on current page and rows per page
  * @dateCreate 2025-12-17
+ * @param {Array} data - optional data (search / filter result)
  */
-function renderPaginatedTable() {
-  // Calculate start & end index of current page
+export function renderPaginatedTable(data) {
+  // Nếu có data mới → cập nhật currentData
+  if (Array.isArray(data)) {
+    currentData = data;
+    currentPage = 1; // reset về trang 1 khi filter/search
+  }
+
   const startIndex = (currentPage - 1) * rowsPerPage;
   const endIndex = startIndex + rowsPerPage;
 
-  // Slice data for current page
   const pageData = currentData.slice(startIndex, endIndex);
 
-  // Render table rows
   renderTable(pageData);
 
-  // Update pagination footer info
   updatePaginationInfo();
 }
+
+
 
 /**
  * Update pagination information (total records, page range, buttons state)
